@@ -803,6 +803,17 @@ footer a:hover { opacity: 1; color: var(--yellow); }
 }
 .foot-brand img { width: 32px; height: 35px; }
 .foot-links { display: flex; gap: 22px; flex-wrap: wrap; }
+.foot-badge {
+  margin-top: 26px; padding-top: 22px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  display: flex; justify-content: center; align-items: center;
+}
+.foot-badge a {
+  display: inline-block; line-height: 0; opacity: 1;
+  transition: transform 0.14s ease, filter 0.14s ease;
+}
+.foot-badge a:hover { transform: translateY(-2px); filter: brightness(1.04); }
+.foot-badge img { display: block; max-width: 100%; height: auto; }
 
 /* Language switching */
 html[data-lang="en"] [data-i18n="nl"] { display: none !important; }

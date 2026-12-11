@@ -1,0 +1,667 @@
+<!doctype html>
+<html
+  lang="en"
+  data-lang="en"
+  data-title-en="Full Lock Setup Guide (Android &amp; iPad) — KinderKiosk"
+  data-title-nl="Volledige vergrendeling instellen (Android &amp; iPad) — KinderKiosk"
+  data-desc-en="Step-by-step setup guide for KinderKiosk Full Lock on Android (QR code for new/reset tablets or 1-click USB browser setup) and Apple (iPad &amp; iPhone)."
+  data-desc-nl="Stap-voor-stap uitleg om KinderKiosk in te stellen op Android (QR-code bij nieuwe tablet of 1-klik USB-instelhulp) en Apple (iPad &amp; iPhone)."
+>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Full Lock Setup Guide (Android &amp; iPad) — KinderKiosk</title>
+  <meta name="description" content="Step-by-step setup guide for KinderKiosk Full Lock on Android (QR code for new/reset tablets or 1-click USB browser setup) and Apple (iPad &amp; iPhone).">
+  <meta name="theme-color" content="#22193F">
+  <link rel="canonical" href="https://kinderkiosk.org/setup/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="KinderKiosk">
+  <meta property="og:url" content="https://kinderkiosk.org/setup/">
+  <meta property="og:title" content="Full Lock Setup Guide (Android &amp; iPad) — KinderKiosk">
+  <meta property="og:description" content="Enable Full Lock on Android in 2 minutes via QR code or 1-click browser USB setup, or configure iPad &amp; iPhone Screen Time.">
+  <meta property="og:image" content="https://kinderkiosk.org/assets/og-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Full Lock Setup Guide — KinderKiosk">
+  <meta name="twitter:description" content="Guided setup for KinderKiosk Full Lock on Android and Apple devices.">
+  <meta name="twitter:image" content="https://kinderkiosk.org/assets/og-card.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/lang.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://kinderkiosk.org/" },
+          { "@type": "ListItem", "position": 2, "name": "Full Lock Setup", "item": "https://kinderkiosk.org/setup/" }
+        ]
+      },
+      {
+        "@type": "HowTo",
+        "name": "How to enable KinderKiosk Full Lock on an Android tablet or phone",
+        "description": "Enable Android Device Owner Full Lock for KinderKiosk in 2 minutes using either a QR code on a new/reset device or 1-click WebUSB setup in Chrome or Edge.",
+        "totalTime": "PT2M",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Choose Android or Apple",
+            "text": "Select Android tablet or phone (Android 8–16) or Apple iPad/iPhone on kinderkiosk.org/setup."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Pick QR code (new/reset device) or USB setup (keep data)",
+            "text": "On a brand-new or factory-reset tablet, tap the welcome screen 6 times to scan the QR code. On an existing tablet, enable USB debugging by searching Build number in Settings."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Activate Full Lock in one click",
+            "text": "Connect via USB in Chrome or Edge and click Enable Full Lock so Home, Quick Settings, and the Play Store stay closed during Kids mode."
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="/">
+        <img src="/favicon.svg" alt="">
+        <span>KinderKiosk</span>
+      </a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="/#features"><span data-i18n="en">Features</span><span data-i18n="nl">Functies</span></a>
+        <a href="/#compare"><span data-i18n="en">Compare</span><span data-i18n="nl">Vergelijk</span></a>
+        <a href="/guides/"><span data-i18n="en">Guides</span><span data-i18n="nl">Gidsen</span></a>
+        <a href="/support/"><span data-i18n="en">Support</span><span data-i18n="nl">Hulp</span></a>
+        <a href="/privacy/"><span data-i18n="en">Privacy</span><span data-i18n="nl">Privacy</span></a>
+        <a class="nav-cta" href="/setup/" aria-current="page"><span class="cta-full"><span data-i18n="en">Full Lock Setup</span><span data-i18n="nl">Volledige vergrendeling</span></span><span class="cta-short"><span data-i18n="en">Setup</span><span data-i18n="nl">Instellen</span></span></a>
+      </nav>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" data-set-lang="en">EN</button>
+        <button type="button" data-set-lang="nl">NL</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap-narrow subpage">
+    <section class="hero">
+      <div data-i18n="en">
+        <h1>Set up KinderKiosk</h1>
+        <p class="lead">Choose your device below to get the easiest step-by-step setup.</p>
+      </div>
+      <div data-i18n="nl">
+        <h1>KinderKiosk instellen</h1>
+        <p class="lead">Kies hieronder je apparaat voor de makkelijkste stap-voor-stap uitleg.</p>
+      </div>
+    </section>
+
+    <!-- STEP 1: Choose platform (Android vs Apple) -->
+    <section id="panel-platform" class="setup-panel active">
+      <div class="card">
+        <div class="step-head">
+          <span class="step-badge">1</span>
+          <h2>
+            <span data-i18n="en">Which device are you setting up?</span>
+            <span data-i18n="nl">Welk apparaat stel je in?</span>
+          </h2>
+        </div>
+
+        <div class="choice-grid" role="group" aria-label="Choose platform">
+          <button type="button" class="choice-card" id="pick-android">
+            <div class="choice-top">
+              <span class="choice-icon bg-green" style="color:#fff;">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18a.5.5 0 1 0-.87-.5l-1.87 3.23A11.43 11.43 0 0 0 12 8c-1.69 0-3.28.37-4.7 1.03L5.43 5.8a.5.5 0 1 0-.87.5l1.84 3.18C3.89 10.89 2.2 13.45 2 16.5h20c-.2-3.05-1.89-5.61-4.4-7.02zM7.5 14a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm9 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2z"/></svg>
+              </span>
+              <span class="choice-pill"><span data-i18n="en">Android 8–16</span><span data-i18n="nl">Android 8–16</span></span>
+            </div>
+            <h3><span data-i18n="en">Android tablet or phone</span><span data-i18n="nl">Android-tablet of telefoon</span></h3>
+            <p>
+              <span data-i18n="en">Full Lock via QR code (no computer) or 1-click USB browser setup.</span>
+              <span data-i18n="nl">Volledige vergrendeling via QR-code (geen computer) of 1-klik USB-instelhulp.</span>
+            </p>
+          </button>
+
+          <button type="button" class="choice-card" id="pick-apple">
+            <div class="choice-top">
+              <span class="choice-icon bg-blue" style="color:#fff;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.36 1.64c0 1.14-.42 2.2-1.15 3-.83.92-2.06 1.54-3.27 1.45-.14-1.1.38-2.25 1.12-3.04.77-.83 2.09-1.44 3.3-1.41zM20.6 17.07c-.56 1.26-.83 1.82-1.56 2.93-1.02 1.55-2.46 3.49-4.24 3.5-1.58.02-1.99-1.03-4.14-1.02-2.15.01-2.6 1.04-4.18 1.02-1.78-.02-3.14-1.77-4.16-3.32C-.13 16.45-.4 11.4 1.83 8.15c1.54-2.25 3.97-3.57 6.26-3.57 2.32 0 3.78 1.27 5.7 1.27 1.86 0 2.99-1.28 5.68-1.28 2.03 0 4.18 1.11 5.71 3.02-5.02 2.75-4.2 9.91-.58 9.48z"/></svg>
+              </span>
+              <span class="choice-pill choice-pill-soft"><span data-i18n="en">iPad &amp; iPhone</span><span data-i18n="nl">iPad &amp; iPhone</span></span>
+            </div>
+            <h3><span data-i18n="en">Apple iPad or iPhone</span><span data-i18n="nl">Apple iPad of iPhone</span></h3>
+            <p>
+              <span data-i18n="en">Quick on-device setup using Apple Screen Time — no computer or reset.</span>
+              <span data-i18n="nl">Snel op het apparaat zelf via Apple Schermtijd — geen computer of reset.</span>
+            </p>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ANDROID METHOD CHOOSER -->
+    <section id="panel-android-choice" class="setup-panel">
+      <div class="wizard-bar">
+        <button type="button" class="wizard-back" data-go="platform">
+          <span>←</span>
+          <span data-i18n="en">Change device</span>
+          <span data-i18n="nl">Ander apparaat kiezen</span>
+        </button>
+        <span class="wizard-crumb">Android</span>
+      </div>
+      <div class="card">
+        <div class="step-head">
+          <span class="step-badge">2</span>
+          <h2>
+            <span data-i18n="en">How would you like to enable Full Lock?</span>
+            <span data-i18n="nl">Hoe wil je volledige vergrendeling aanzetten?</span>
+          </h2>
+        </div>
+        <div data-i18n="en">
+          <p>Both options give you the exact same unbreakable Full Lock (all Play Store games work, Quick Settings stay closed, survives restarts). Choose the one that fits your device:</p>
+        </div>
+        <div data-i18n="nl">
+          <p>Beide opties geven precies dezelfde volledige vergrendeling (alle Play Store-spellen werken, snelle instellingen blijven dicht, blijft actief na herstart). Kies wat past bij jouw apparaat:</p>
+        </div>
+
+        <div class="choice-grid" role="group" aria-label="Choose Android setup method">
+          <button type="button" class="choice-card" id="pick-android-qr">
+            <div class="choice-top">
+              <span class="choice-icon bg-yellow" style="color:var(--ink);">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.2"/><rect x="14" y="3" width="7" height="7" rx="1.2"/><rect x="3" y="14" width="7" height="7" rx="1.2"/><path d="M14 14h3v3h-3zM20 14v3M14 20h6M20 20h.01"/></svg>
+              </span>
+              <span class="choice-pill"><span data-i18n="en">Recommended · Easiest</span><span data-i18n="nl">Aanbevolen · Makkelijkst</span></span>
+            </div>
+            <h3>
+              <span data-i18n="en">New device or factory reset</span>
+              <span data-i18n="nl">Nieuw apparaat of fabrieksreset</span>
+            </h3>
+            <p>
+              <span data-i18n="en">Best for a dedicated kids' tablet. Just tap the Welcome screen 6 times and scan a QR code — no Build number, no USB cable, no computer.</span>
+              <span data-i18n="nl">Ideaal voor een vaste kindertablet. Tik 6× op het welkomstscherm en scan een QR-code — geen buildnummer, geen USB-kabel, geen computer.</span>
+            </p>
+          </button>
+
+          <button type="button" class="choice-card" id="pick-android-usb">
+            <div class="choice-top">
+              <span class="choice-icon bg-blue" style="color:#fff;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2.5"/><path d="M2 20h20"/></svg>
+              </span>
+              <span class="choice-pill choice-pill-soft"><span data-i18n="en">No reset · Keep data</span><span data-i18n="nl">Geen reset · Alles blijft staan</span></span>
+            </div>
+            <h3>
+              <span data-i18n="en">Set up from PC / laptop (USB)</span>
+              <span data-i18n="nl">Instellen vanaf pc / laptop (USB)</span>
+            </h3>
+            <p>
+              <span data-i18n="en">Keep your existing apps and photos. Turn on USB debugging, plug into Chrome or Edge, and click one button.</span>
+              <span data-i18n="nl">Behoud je bestaande apps en foto's. Zet USB-foutopsporing aan, sluit aan op Chrome of Edge en klik op één knop.</span>
+            </p>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ANDROID PATH A: QR CODE PROVISIONING (NEW OR FACTORY RESET) -->
+    <section id="panel-android-qr" class="setup-panel">
+      <div class="wizard-bar">
+        <button type="button" class="wizard-back" data-go="android-choice">
+          <span>←</span>
+          <span data-i18n="en">Other Android options</span>
+          <span data-i18n="nl">Andere Android-optie</span>
+        </button>
+        <span class="wizard-crumb"><span data-i18n="en">Android · QR Code Setup</span><span data-i18n="nl">Android · QR-code</span></span>
+      </div>
+      <div class="card">
+        <div class="step-head">
+          <span class="step-badge">1</span>
+          <h2>
+            <span data-i18n="en">Set up with QR code (no computer needed)</span>
+            <span data-i18n="nl">Instellen met QR-code (geen computer nodig)</span>
+          </h2>
+        </div>
+
+        <div data-i18n="en">
+          <p>Android includes an official setup mode on the very first screen of a brand-new or factory-reset tablet. It installs KinderKiosk and enables Full Lock automatically in about 60 seconds.</p>
+          <ul class="clean">
+            <li><strong>Start at the Welcome screen:</strong> On a brand-new tablet, stay on the very first <em>"Hi there"</em> screen (don't sign in yet). If the tablet is already in use, back up anything you want to keep and run <em>Settings → System → Reset options → Erase all data (factory reset)</em>.</li>
+            <li><strong>Open Android's QR scanner:</strong> Tap anywhere on the blank Welcome screen <strong>6 times in a row</strong>. Android opens its built-in QR code reader.</li>
+            <li><strong>Scan the KinderKiosk QR code</strong> below and connect to Wi-Fi when asked. Android downloads KinderKiosk, activates Full Lock, and keeps the Play Store and all system apps enabled.</li>
+            <li><strong>Sign in &amp; add games:</strong> Once finished, sign in to the Play Store with <strong>your own parent Google account</strong> (not a child Family Link account), install your child's games, and tap <strong>Start Kids mode</strong>.</li>
+          </ul>
+        </div>
+
+        <div data-i18n="nl">
+          <p>Android heeft een officiële instelmodus op het allereerste scherm van een nieuwe of net geresette tablet. Daarmee installeert Android KinderKiosk en zet het de volledige vergrendeling in ongeveer 60 seconden automatisch aan.</p>
+          <ul class="clean">
+            <li><strong>Begin op het welkomstscherm:</strong> Blijf op een nieuwe tablet op het allereerste <em>„Hallo / Welkom”</em>-scherm (log nog niet in). Is de tablet al in gebruik? Maak een back-up van wat je wilt bewaren en kies <em>Instellingen → Systeem → Resetopties → Alle gegevens wissen (fabrieksinstellingen)</em>.</li>
+            <li><strong>Open de QR-scanner van Android:</strong> Tik <strong>6 keer achter elkaar</strong> op een lege plek van het welkomstscherm. Android opent dan vanzelf de QR-scanner.</li>
+            <li><strong>Scan de KinderKiosk QR-code</strong> hieronder en verbind met wifi als Android daarom vraagt. Android downloadt KinderKiosk, zet volledige vergrendeling aan en laat de Play Store en alle systeem-apps gewoon staan.</li>
+            <li><strong>Inloggen &amp; spellen kiezen:</strong> Log daarna in bij de Play Store met <strong>je eigen ouderaccount</strong> (niet een Family Link-kinderaccount), installeer de spellen en tik op <strong>Kindermodus starten</strong>.</li>
+          </ul>
+        </div>
+
+        <div class="qr-box">
+          <div class="qr-placeholder" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v3M14 20h6"/></svg>
+            <span><span data-i18n="en">QR activates at v1.0</span><span data-i18n="nl">QR actief bij v1.0</span></span>
+          </div>
+          <div class="qr-copy">
+            <div data-i18n="en">
+              <h3>KinderKiosk Setup QR Code</h3>
+              <p>The scannable provisioning QR code will appear right here as soon as the signed Google Play v1.0 release is published (it links directly to the signed KinderKiosk release package and automatically stays up to date through Google Play).</p>
+              <p style="margin-top:8px;">Testing a pre-release build today? <a href="#usb" data-go="android-usb"><strong>Switch to Set up from PC / laptop (USB)</strong></a>.</p>
+            </div>
+            <div data-i18n="nl">
+              <h3>KinderKiosk Instel-QR-code</h3>
+              <p>De scanbare QR-code verschijnt direct hier zodra de ondertekende Google Play v1.0-versie live staat (hij verwijst rechtstreeks naar het ondertekende installatiepakket en blijft daarna automatisch up-to-date via Google Play).</p>
+              <p style="margin-top:8px;">Test je vandaag al een vroege versie? <a href="#usb" data-go="android-usb"><strong>Ga naar Instellen vanaf pc / laptop (USB)</strong></a>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ANDROID PATH B: PC / LAPTOP VIA USB DEBUGGING (WEBUSB) -->
+    <section id="panel-android-usb" class="setup-panel">
+      <div class="wizard-bar">
+        <button type="button" class="wizard-back" data-go="android-choice">
+          <span>←</span>
+          <span data-i18n="en">Other Android options</span>
+          <span data-i18n="nl">Andere Android-optie</span>
+        </button>
+        <span class="wizard-crumb"><span data-i18n="en">Android · USB Setup</span><span data-i18n="nl">Android · USB-instelhulp</span></span>
+      </div>
+      <div class="card">
+        <div class="step-head">
+          <span class="step-badge">1</span>
+          <h2>
+            <span data-i18n="en">Prepare the Android device (no reset)</span>
+            <span data-i18n="nl">Bereid het Android-apparaat voor (geen reset)</span>
+          </h2>
+        </div>
+        <div data-i18n="en">
+          <ul class="clean">
+            <li><strong>Install KinderKiosk</strong> on the tablet or phone first.</li>
+            <li><strong>Temporarily sign out of accounts:</strong> open <em>Settings → Passwords &amp; accounts</em> and remove Google (and any other) accounts, plus any extra users or work profile. Your apps and games stay — you sign back in at step 3.</li>
+            <li><strong>Turn on USB debugging:</strong> find <em>Build number</em> and tap it 7 times, then open <em>Developer options</em> and turn on <em>USB debugging</em>.</li>
+          </ul>
+          <div class="search-tip">
+            <strong>Quick tip — can't find Build number?</strong> Many brands hide it 2–3 menus deep. Open Android <em>Settings</em>, tap the <strong>magnifying glass (Search)</strong> at the top, and type <strong>Build number</strong> — then tap it 7 times. Next, search for <strong>USB debugging</strong> to jump straight to the switch.
+          </div>
+        </div>
+        <div data-i18n="nl">
+          <ul class="clean">
+            <li><strong>Installeer KinderKiosk</strong> eerst op de tablet of telefoon.</li>
+            <li><strong>Log tijdelijk uit bij accounts:</strong> ga naar <em>Instellingen → Wachtwoorden en accounts</em> en verwijder tijdelijk Google- en andere accounts, plus extra gebruikers of een werkprofiel. Je apps en spellen blijven staan — bij stap 3 log je weer in.</li>
+            <li><strong>Zet USB-foutopsporing aan:</strong> zoek <em>Buildnummer</em> op, tik er 7 keer op, open <em>Ontwikkelaarsopties</em> en zet <em>USB-foutopsporing</em> aan.</li>
+          </ul>
+          <div class="search-tip">
+            <strong>Snelle tip — Buildnummer lastig te vinden?</strong> Veel merken verstoppen het 2–3 menu's diep. Open de Android-<em>Instellingen</em>, tik bovenin op het <strong>vergrootglas (Zoeken)</strong> en typ <strong>Buildnummer</strong> — tik er daarna 7 keer op. Zoek daarna op <strong>USB-foutopsporing</strong> om direct naar de schakelaar te springen.
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="step-head">
+          <span class="step-badge">2</span>
+          <h2>
+            <span data-i18n="en">Connect via USB and enable Full Lock</span>
+            <span data-i18n="nl">Sluit aan via USB en zet volledige vergrendeling aan</span>
+          </h2>
+        </div>
+        <div data-i18n="en">
+          <p>Plug the tablet or phone into this computer with a USB data cable, then click the button below in <strong>Google Chrome</strong> or <strong>Microsoft Edge</strong>. Everything runs locally in your browser — nothing is uploaded anywhere.</p>
+        </div>
+        <div data-i18n="nl">
+          <p>Sluit de tablet of telefoon met een USB-datakabel aan op deze computer en klik hieronder op de knop in <strong>Google Chrome</strong> of <strong>Microsoft Edge</strong>. Alles draait lokaal in je browser — er wordt niets verstuurd.</p>
+        </div>
+
+        <div id="browser-warning" class="status-box warn">
+          <span data-i18n="en">Your current browser does not support WebUSB. Open <strong>kinderkiosk.org/setup</strong> in <strong>Google Chrome</strong> or <strong>Microsoft Edge</strong> on a computer, or use the manual command below.</span>
+          <span data-i18n="nl">Je huidige browser ondersteunt geen WebUSB. Open <strong>kinderkiosk.org/setup</strong> in <strong>Google Chrome</strong> of <strong>Microsoft Edge</strong> op een computer, of gebruik het handmatige commando hieronder.</span>
+        </div>
+
+        <div class="actions">
+          <button id="lock-btn" type="button" class="btn btn-primary">
+            <span data-i18n="en">Connect &amp; Enable Full Lock</span>
+            <span data-i18n="nl">Verbinden &amp; volledige vergrendeling aanzetten</span>
+          </button>
+        </div>
+
+        <div id="status-box" class="status-box" role="status" aria-live="polite"></div>
+
+        <details>
+          <summary>
+            <span data-i18n="en">Prefer the command line (adb)?</span>
+            <span data-i18n="nl">Liever via de opdrachtregel (adb)?</span>
+          </summary>
+          <div data-i18n="en">
+            <p>With Android Platform Tools installed, run this single command:</p>
+          </div>
+          <div data-i18n="nl">
+            <p>Met Android Platform Tools geïnstalleerd voer je dit ene commando uit:</p>
+          </div>
+          <pre class="cmd">adb shell dpm set-device-owner nl.speelhoek/.KioskAdminReceiver</pre>
+          <button id="copy-cmd" type="button" class="btn btn-outline" style="padding: 9px 18px; font-size: 0.92rem;">
+            <span data-i18n="en">Copy command</span>
+            <span data-i18n="nl">Commando kopiëren</span>
+          </button>
+        </details>
+      </div>
+
+      <div class="card">
+        <div class="step-head">
+          <span class="step-badge">3</span>
+          <h2>
+            <span data-i18n="en">Finish on the device</span>
+            <span data-i18n="nl">Afronden op het apparaat</span>
+          </h2>
+        </div>
+        <div data-i18n="en">
+          <ul class="clean">
+            <li>Unplug the USB cable and switch <strong>USB debugging</strong> (and Developer options) back off.</li>
+            <li>Sign back in to Google with <strong>your own parent account</strong> (not your child's Family Link account, which conflicts with Android's device-owner mode). Google may label it a "work account" — just enter your own email address.</li>
+            <li>Open KinderKiosk, choose games and websites, and tap <strong>Start Kids mode</strong>.</li>
+          </ul>
+        </div>
+        <div data-i18n="nl">
+          <ul class="clean">
+            <li>Haal de USB-kabel los en zet <strong>USB-foutopsporing</strong> (en Ontwikkelaarsopties) weer uit.</li>
+            <li>Log weer in bij Google met <strong>je eigen ouderaccount</strong> (niet het Family Link-account van je kind, want dat werkt niet samen met apparaatbeheer). Google noemt het mogelijk een „werkaccount” — vul gewoon je eigen e-mailadres in.</li>
+            <li>Open KinderKiosk, kies spellen en websites en tik op <strong>Kindermodus starten</strong>.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- APPLE (iPad / iPhone) PANEL -->
+    <section id="panel-apple" class="setup-panel">
+      <div class="wizard-bar">
+        <button type="button" class="wizard-back" data-go="platform">
+          <span>←</span>
+          <span data-i18n="en">Change device</span>
+          <span data-i18n="nl">Ander apparaat kiezen</span>
+        </button>
+        <span class="wizard-crumb">Apple · iPad &amp; iPhone</span>
+      </div>
+      <div class="card">
+        <div class="step-head">
+          <span class="step-badge">✓</span>
+          <h2>
+            <span data-i18n="en">Apple iPad &amp; iPhone setup (no computer, no reset)</span>
+            <span data-i18n="nl">Instellen op Apple iPad &amp; iPhone (geen computer, geen reset)</span>
+          </h2>
+        </div>
+
+        <div data-i18n="en">
+          <p>On iPad and iPhone, KinderKiosk uses Apple's built-in <strong>Screen Time</strong> framework — so there is no USB cable, no factory reset, and no computer needed:</p>
+          <ul class="clean">
+            <li><strong>Install KinderKiosk</strong> from the Apple App Store.</li>
+            <li><strong>Approve Screen Time access</strong> with Face ID or Touch ID (2 taps).</li>
+            <li><strong>Pick the apps &amp; websites</strong> your child may use, set time limits or bedtime, and tap <strong>Start Kids mode</strong>. Everything else is shielded automatically with KinderKiosk's calm rest screen.</li>
+          </ul>
+          <div class="search-tip">
+            <strong>Good to know on iOS:</strong> Make sure your child does not know the iPad or iPhone's own device passcode (Apple allows the device passcode to change Screen Time settings).
+          </div>
+          <p style="margin-top:16px;"><strong>Status:</strong> The iPad &amp; iPhone version of KinderKiosk is currently in development. Want to join the TestFlight beta when it's ready? Email <a href="mailto:support@kinderkiosk.org">support@kinderkiosk.org</a>.</p>
+        </div>
+
+        <div data-i18n="nl">
+          <p>Op iPad en iPhone gebruikt KinderKiosk de ingebouwde <strong>Schermtijd</strong>-functie van Apple — er is dus geen USB-kabel, geen fabrieksreset en geen computer nodig:</p>
+          <ul class="clean">
+            <li><strong>Installeer KinderKiosk</strong> vanuit de Apple App Store.</li>
+            <li><strong>Geef toegang tot Schermtijd</strong> met Face ID of Touch ID (2 tikken).</li>
+            <li><strong>Kies de apps &amp; websites</strong> die je kind mag gebruiken, stel speeltijd of bedtijd in en tik op <strong>Kindermodus starten</strong>. Alle andere apps worden automatisch afgeschermd met het rustige scherm van KinderKiosk.</li>
+          </ul>
+          <div class="search-tip">
+            <strong>Goed om te weten op iOS:</strong> Zorg dat je kind de toegangscode van de iPad of iPhone zelf niet weet (bij Apple kun je met de apparaatcode Schermtijd-rechten aanpassen).
+          </div>
+          <p style="margin-top:16px;"><strong>Status:</strong> De versie voor iPad &amp; iPhone is momenteel in ontwikkeling. Wil je meedoen met de TestFlight-bèta zodra die klaar is? Mail naar <a href="mailto:support@kinderkiosk.org">support@kinderkiosk.org</a>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <svg class="footer-wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,32 Q360,74 720,28 Q1080,-12 1440,36 L1440,70 L0,70 Z" fill="#22193F"/>
+  </svg>
+  <footer>
+    <div class="wrap foot">
+      <div class="foot-brand">
+        <img src="/favicon.svg" alt="">
+        <span>KinderKiosk</span>
+      </div>
+      <div class="foot-links">
+        <a href="/"><span data-i18n="en">Home</span><span data-i18n="nl">Start</span></a>
+        <a href="/guides/"><span data-i18n="en">Parent Guides</span><span data-i18n="nl">Oudergidsen</span></a>
+        <a href="/support/"><span data-i18n="en">Support &amp; FAQ</span><span data-i18n="nl">Hulp &amp; vragen</span></a>
+        <a href="/privacy/"><span data-i18n="en">Privacy Policy</span><span data-i18n="nl">Privacybeleid</span></a>
+        <a href="mailto:support@kinderkiosk.org">support@kinderkiosk.org</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module">
+    const panels = {
+      'platform': document.getElementById('panel-platform'),
+      'android-choice': document.getElementById('panel-android-choice'),
+      'android-qr': document.getElementById('panel-android-qr'),
+      'android-usb': document.getElementById('panel-android-usb'),
+      'apple': document.getElementById('panel-apple'),
+    };
+
+    function showPanel(id) {
+      Object.entries(panels).forEach(([key, el]) => {
+        el.classList.toggle('active', key === id);
+      });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    document.getElementById('pick-android').addEventListener('click', () => showPanel('android-choice'));
+    document.getElementById('pick-apple').addEventListener('click', () => showPanel('apple'));
+    document.getElementById('pick-android-qr').addEventListener('click', () => showPanel('android-qr'));
+    document.getElementById('pick-android-usb').addEventListener('click', () => showPanel('android-usb'));
+    document.querySelectorAll('[data-go]').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        showPanel(btn.getAttribute('data-go'));
+      });
+    });
+
+    // Optional URL shortcuts (?device=apple, ?device=android&method=usb, #usb, #qr)
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('device') === 'apple') {
+      showPanel('apple');
+    } else if (params.get('method') === 'usb' || window.location.hash === '#usb') {
+      showPanel('android-usb');
+    } else if (params.get('method') === 'qr' || window.location.hash === '#qr') {
+      showPanel('android-qr');
+    } else if (params.get('device') === 'android') {
+      showPanel('android-choice');
+    }
+
+    // --- WebUSB 1-click Full Lock setup ---
+    const lockBtn = document.getElementById('lock-btn');
+    const statusBox = document.getElementById('status-box');
+    const browserWarning = document.getElementById('browser-warning');
+    const copyCmdBtn = document.getElementById('copy-cmd');
+    const CMD = 'dpm set-device-owner nl.speelhoek/.KioskAdminReceiver';
+
+    function isNl() {
+      return document.documentElement.getAttribute('data-lang') === 'nl';
+    }
+    function t(en, nl) {
+      return isNl() ? nl : en;
+    }
+    function showStatus(kind, html) {
+      statusBox.className = 'status-box show ' + kind;
+      statusBox.innerHTML = html;
+    }
+
+    if (!('usb' in navigator)) {
+      browserWarning.classList.add('show');
+      lockBtn.disabled = true;
+    }
+
+    copyCmdBtn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText('adb shell ' + CMD);
+        copyCmdBtn.textContent = t('Copied!', 'Gekopieerd!');
+        setTimeout(() => {
+          copyCmdBtn.innerHTML = '<span data-i18n="en">Copy command</span><span data-i18n="nl">Commando kopiëren</span>';
+        }, 2000);
+      } catch (_) {}
+    });
+
+    function explainOutput(raw) {
+      const text = (raw || '').trim();
+      const lower = text.toLowerCase();
+
+      if (lower.includes('success')) {
+        return {
+          kind: 'ok',
+          msg: t(
+            '<strong>Full Lock is now active!</strong> You can unplug the USB cable, switch USB debugging off, and sign back in to Google on the device.',
+            '<strong>Volledige vergrendeling is nu actief!</strong> Je kunt de USB-kabel loshalen, USB-foutopsporing uitzetten en weer inloggen bij Google op het apparaat.'
+          )
+        };
+      }
+      if (lower.includes('already set') || lower.includes('already the device owner') || lower.includes('already has a device owner')) {
+        return {
+          kind: 'ok',
+          msg: t(
+            '<strong>Already set:</strong> Full Lock is already active on this device.',
+            '<strong>Al ingesteld:</strong> Volledige vergrendeling is al actief op dit apparaat.'
+          )
+        };
+      }
+      if (lower.includes('account') || lower.includes('profile owner')) {
+        return {
+          kind: 'err',
+          msg: t(
+            '<strong>Accounts are still on the device.</strong> Remove all Google and other accounts in <em>Settings → Passwords &amp; accounts</em> (your apps stay), then click the button again.',
+            '<strong>Er staan nog accounts op het apparaat.</strong> Verwijder tijdelijk alle Google- en andere accounts via <em>Instellingen → Wachtwoorden en accounts</em> (je apps blijven staan) en klik opnieuw op de knop.'
+          )
+        };
+      }
+      if (lower.includes('several users') || lower.includes('multiple users') || lower.includes('more than one user')) {
+        return {
+          kind: 'err',
+          msg: t(
+            '<strong>Extra users or profiles detected.</strong> Remove extra users (<em>Settings → Users</em>), work profiles, Private Space, or Samsung Secure Folder, then try again.',
+            '<strong>Extra gebruikers of profielen gevonden.</strong> Verwijder eerst extra gebruikers (<em>Instellingen → Gebruikers</em>), een werkprofiel, Privéruimte of Beveiligde map en probeer opnieuw.'
+          )
+        };
+      }
+      if (lower.includes('unknown admin') || lower.includes('not installed')) {
+        return {
+          kind: 'err',
+          msg: t(
+            '<strong>KinderKiosk was not found on this device.</strong> Install KinderKiosk first, then click the button again.',
+            '<strong>KinderKiosk is niet gevonden op dit apparaat.</strong> Installeer KinderKiosk eerst en klik daarna opnieuw op de knop.'
+          )
+        };
+      }
+      return {
+        kind: 'err',
+        msg: t('Could not enable Full Lock:', 'Volledige vergrendeling aanzetten is niet gelukt:') +
+          '<pre class="cmd" style="margin-top:8px;">' + text.replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c])) + '</pre>'
+      };
+    }
+
+    lockBtn.addEventListener('click', async () => {
+      lockBtn.disabled = true;
+      let adb = null;
+      try {
+        showStatus('info', t('Loading USB setup module…', 'USB-instelmodule laden…'));
+
+        const [
+          { Adb, AdbDaemonTransport },
+          { AdbDaemonWebUsbDeviceManager },
+          { default: AdbWebCredentialStore }
+        ] = await Promise.all([
+          import('https://esm.sh/@yume-chan/adb@2.1.0'),
+          import('https://esm.sh/@yume-chan/adb-daemon-webusb@2.1.0'),
+          import('https://esm.sh/@yume-chan/adb-credential-web@2.1.0')
+        ]);
+
+        const manager = AdbDaemonWebUsbDeviceManager.BROWSER;
+        if (!manager) {
+          browserWarning.classList.add('show');
+          return;
+        }
+
+        showStatus('info', t(
+          'Select your Android tablet or phone in the browser popup…',
+          'Kies je Android-tablet of telefoon in de pop-up van je browser…'
+        ));
+
+        const device = await manager.requestDevice();
+        if (!device) {
+          showStatus('warn', t(
+            'No device selected. Make sure the USB cable is plugged in and USB debugging is turned on.',
+            'Geen apparaat gekozen. Controleer of de USB-kabel is aangesloten en USB-foutopsporing aan staat.'
+          ));
+          return;
+        }
+
+        showStatus('info', t(
+          'Connecting… If the device asks <strong>"Allow USB debugging?"</strong>, tap <strong>Allow</strong>.',
+          'Verbinden… Vraagt het apparaat <strong>„USB-foutopsporing toestaan?”</strong>, tik dan op <strong>Toestaan</strong>.'
+        ));
+
+        const connection = await device.connect();
+        const credentialStore = new AdbWebCredentialStore('KinderKiosk');
+        const transport = await AdbDaemonTransport.authenticate({
+          serial: device.serial,
+          connection,
+          credentialStore,
+        });
+        adb = new Adb(transport);
+
+        showStatus('info', t(
+          'Activating Full Lock on the device…',
+          'Volledige vergrendeling activeren op het apparaat…'
+        ));
+
+        const output = await Promise.race([
+          adb.subprocess.noneProtocol.spawnWaitText(CMD),
+          new Promise((_, reject) => setTimeout(() => reject(new Error('timeout')), 15000))
+        ]);
+
+        const result = explainOutput(output);
+        showStatus(result.kind, result.msg);
+      } catch (err) {
+        const msg = (err && err.message) ? err.message : String(err);
+        const lower = msg.toLowerCase();
+        if (lower.includes('claim') || lower.includes('busy') || lower.includes('unable to claim')) {
+          showStatus('err', t(
+            '<strong>USB connection is busy.</strong> Another program (such as Android Studio or a local adb server) is currently using USB debugging. Close it or run <code>adb kill-server</code>, then try again.',
+            '<strong>USB-verbinding is bezet.</strong> Een ander programma (zoals Android Studio of adb) gebruikt USB-foutopsporing. Sluit dat af of voer <code>adb kill-server</code> uit en probeer opnieuw.'
+          ));
+        } else if (lower.includes('timeout')) {
+          showStatus('warn', t(
+            'Timed out waiting for a reply. Check KinderKiosk on the device — Full Lock may already be active.',
+            'Wachten op antwoord duurde te lang. Kijk in KinderKiosk op het apparaat — mogelijk is de volledige vergrendeling al actief.'
+          ));
+        } else {
+          showStatus('err', t('Could not connect: ', 'Verbinden is niet gelukt: ') +
+            msg.replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c])));
+        }
+      } finally {
+        try { if (adb) await adb.close(); } catch (_) {}
+        lockBtn.disabled = !('usb' in navigator);
+      }
+    });
+  </script>
+</body>
+</html>

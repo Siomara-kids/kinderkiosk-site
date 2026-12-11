@@ -1,0 +1,21 @@
+{
+  "name": "KinderKiosk",
+  "short_name": "KinderKiosk",
+  "description": "A calm, playful, locked-down play corner for young kids (ages 3–8). Only the games and websites you choose.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFF6E6",
+  "theme_color": "#22193F",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

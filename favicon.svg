@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 182">
+  <g transform="translate(-36,-29)">
+    <path fill="#FFFFFF" stroke="#22193F" stroke-width="7" d="M68,71h104a16,16 0 0 1 16,16v104a16,16 0 0 1 -16,16h-104a16,16 0 0 1 -16,-16v-104a16,16 0 0 1 16,-16z"/>
+    <path fill="#FF3D3D" stroke="#22193F" stroke-width="7" stroke-linejoin="round" d="M40,71 L60,33 H180 L200,71 Z"/>
+    <path fill="#FF3D3D" stroke="#22193F" stroke-width="5" d="M76,84h28a11,11 0 0 1 11,11v28a11,11 0 0 1 -11,11h-28a11,11 0 0 1 -11,-11v-28a11,11 0 0 1 11,-11z"/>
+    <path fill="#1E6BFF" stroke="#22193F" stroke-width="5" d="M136,84h28a11,11 0 0 1 11,11v28a11,11 0 0 1 -11,11h-28a11,11 0 0 1 -11,-11v-28a11,11 0 0 1 11,-11z"/>
+    <path fill="#FFC20E" stroke="#22193F" stroke-width="5" d="M76,144h28a11,11 0 0 1 11,11v28a11,11 0 0 1 -11,11h-28a11,11 0 0 1 -11,-11v-28a11,11 0 0 1 11,-11z"/>
+    <path fill="#10C45C" stroke="#22193F" stroke-width="5" d="M136,144h28a11,11 0 0 1 11,11v28a11,11 0 0 1 -11,11h-28a11,11 0 0 1 -11,-11v-28a11,11 0 0 1 11,-11z"/>
+  </g>
+</svg>

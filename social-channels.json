@@ -1,0 +1,59 @@
+{
+  "updatedAt": "2026-12-15",
+  "website": "https://kinderkiosk.org/",
+  "brands": {
+    "kinderkiosk": {
+      "name": "KinderKiosk",
+      "tagline": "Calm, privacy-first kids' tablet & show lock (ages 1–11)",
+      "website": "https://kinderkiosk.org/",
+      "channels": [
+        {
+          "platform": "instagram",
+          "locale": "en",
+          "handle": "@kinderkiosken",
+          "url": "https://www.instagram.com/kinderkiosken/",
+          "verified": true
+        },
+        {
+          "platform": "youtube",
+          "locale": "en",
+          "handle": "@kinderkiosken",
+          "channelId": "UCHYyY39-R4ooGh1QiUfcnaw",
+          "url": "https://www.youtube.com/@kinderkiosken",
+          "verified": true
+        },
+        {
+          "platform": "linkedin",
+          "locale": "global",
+          "handle": "kinderkiosk",
+          "organizationUrn": "urn:li:organization:147122687",
+          "url": "https://www.linkedin.com/company/kinderkiosk/",
+          "verified": true
+        }
+      ]
+    },
+    "charly": {
+      "name": "Charly Apps",
+      "tagline": "Playful, 100% ad-free learning apps for ages 3–7: Letters, Drawing, Math & Children's Encyclopedia",
+      "website": "https://kinderkiosk.org/",
+      "channels": [
+        {
+          "platform": "youtube",
+          "locale": "en",
+          "handle": "@letterswithcharly",
+          "channelId": "UCWasLTJa4TZkZi5c8kNVUYw",
+          "url": "https://www.youtube.com/@letterswithcharly",
+          "verified": true
+        },
+        {
+          "platform": "linkedin",
+          "locale": "global",
+          "handle": "charly-apps",
+          "organizationUrn": "urn:li:organization:147122689",
+          "url": "https://www.linkedin.com/company/charly-apps/",
+          "verified": true
+        }
+      ]
+    }
+  }
+}

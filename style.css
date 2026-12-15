@@ -803,6 +803,100 @@ footer a:hover { opacity: 1; color: var(--yellow); }
 }
 .foot-brand img { width: 32px; height: 35px; }
 .foot-links { display: flex; gap: 22px; flex-wrap: wrap; }
+.foot-social {
+  margin-top: 24px; padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  display: flex; justify-content: space-between; align-items: center;
+  gap: 16px 28px; flex-wrap: wrap;
+}
+.foot-social-group {
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+}
+.foot-social-label {
+  font-family: var(--display); font-weight: 700; font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.72); letter-spacing: 0.01em;
+}
+.foot-social-pills {
+  display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+}
+.social-pill {
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 6px 13px; border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1.5px solid rgba(255, 255, 255, 0.22);
+  color: #fff; font-size: 0.84rem; font-weight: 600; opacity: 1;
+  transition: transform 0.12s ease, background 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+}
+.social-pill:hover {
+  transform: translateY(-2px);
+  background: rgba(255, 194, 14, 0.16);
+  border-color: var(--yellow);
+  color: var(--yellow);
+}
+.social-pill svg { width: 15px; height: 15px; flex: none; }
+
+/* Homepage Follow KinderKiosk & Charly Community Strip */
+.social-strip {
+  margin-top: 32px;
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.social-card {
+  background: #fff; border: 2.5px solid var(--ink); border-radius: 26px;
+  box-shadow: 0 6px 0 var(--ink); padding: 24px 24px 22px;
+  display: flex; flex-direction: column; gap: 12px;
+}
+.social-card.social-card-charly {
+  background: linear-gradient(180deg, #ffffff 0%, var(--mint-band) 100%);
+}
+.social-card.social-card-kk {
+  background: linear-gradient(180deg, #ffffff 0%, var(--soft) 100%);
+}
+.social-card-head {
+  display: flex; align-items: center; gap: 12px;
+}
+.social-card-icon {
+  width: 44px; height: 44px; flex: none;
+  border-radius: 13px; border: 2px solid var(--ink);
+  background: #fff; object-fit: contain; padding: 5px;
+}
+.social-card-icon.full-bleed { object-fit: cover; padding: 0; }
+.social-card-head h3 {
+  font-size: 1.2rem; margin: 0; line-height: 1.2;
+}
+.social-card-kicker {
+  display: block; font-size: 0.76rem; font-weight: 800;
+  text-transform: uppercase; letter-spacing: 0.04em; color: var(--teal);
+}
+.social-card-kk .social-card-kicker { color: var(--blue); }
+.social-card p {
+  margin: 0; font-size: 0.94rem; color: var(--muted); flex: 1;
+}
+.social-btn-row {
+  display: flex; flex-wrap: wrap; gap: 9px; margin-top: 4px;
+}
+.social-btn {
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 8px 14px; border-radius: 999px;
+  background: #fff; color: var(--ink); text-decoration: none;
+  border: 2px solid var(--ink); box-shadow: 0 3px 0 var(--ink);
+  font-family: var(--display); font-weight: 600; font-size: 0.88rem;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+}
+.social-btn:hover {
+  transform: translateY(-2px); box-shadow: 0 5px 0 var(--ink);
+  background: var(--yellow); color: var(--ink);
+}
+.social-btn:active {
+  transform: translateY(1px); box-shadow: 0 1px 0 var(--ink);
+}
+.social-btn svg { width: 16px; height: 16px; flex: none; }
+.social-btn-handle {
+  font-family: var(--sans); font-size: 0.8rem; font-weight: 600;
+  color: var(--muted);
+}
+.social-btn:hover .social-btn-handle { color: var(--ink); }
+
 .foot-badge {
   margin-top: 26px; padding-top: 22px;
   border-top: 1px solid rgba(255, 255, 255, 0.14);
@@ -821,7 +915,7 @@ html[data-lang="nl"] [data-i18n="en"] { display: none !important; }
 
 /* Responsive */
 @media (max-width: 900px) {
-  .hero-grid, .split, .bento-grid, .scenes-grid, .steps-grid, .cta-banner, .pricing-grid, .guides-grid { grid-template-columns: 1fr; }
+  .hero-grid, .split, .bento-grid, .scenes-grid, .steps-grid, .cta-banner, .pricing-grid, .guides-grid, .social-strip { grid-template-columns: 1fr; }
   .sky-hero { padding: 38px 0 112px; }
   .section, .scenes-band { padding: 60px 0; }
   .mint-band, .cta-banner { padding: 34px 24px; }
@@ -888,7 +982,7 @@ html[data-lang="nl"] [data-i18n="en"] { display: none !important; }
   .iphone-wrap { width: min(284px, calc(100% - 12px)); }
   .card { padding: 20px 18px; border-width: 2px; border-radius: 22px; box-shadow: 0 4px 0 rgba(34, 25, 63, 0.12); }
   .choice-card { padding: 18px; border-width: 2px; border-radius: 22px; box-shadow: 0 4px 0 var(--ink); }
-  .toy-card, .scene-card, .step-tile, .plan-card, .guide-card { padding: 24px 20px; border-width: 2px; border-radius: 24px; box-shadow: 0 5px 0 var(--ink); }
+  .toy-card, .scene-card, .step-tile, .plan-card, .guide-card, .social-card { padding: 24px 20px; border-width: 2px; border-radius: 24px; box-shadow: 0 5px 0 var(--ink); }
   .mint-band, .cta-banner { padding: 26px 18px; border-width: 2px; border-radius: 26px; box-shadow: 0 6px 0 var(--ink); }
   .compare-wrap { border-width: 2px; border-radius: 22px; box-shadow: 0 5px 0 var(--ink); }
 }
